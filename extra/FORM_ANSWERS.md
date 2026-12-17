@@ -1,116 +1,93 @@
 # Submission form — answers ready to paste
 
-Everything below is written to drop straight into the BharatGen Embeddathon submission form.
-Fill the bracketed placeholders before you submit.
+Numbered to match the form. Bracketed text is the only thing you still fill in.
 
 ---
 
-## Your project
-
-**Project name**
+**1. Project name**
 JanSetu
 
-**Use case**
+**2. Use case**
+A farmer in Bihar types "मेरी फसल बारिश और ओलावृष्टि से खराब हो गई है, फसल बीमा का पैसा कैसे मिलेगा?"
+Keyword search returns Pradhan Mantri Awas Yojana first and puts the right record fourth. JanSetu
+returns Pradhan Mantri Fasal Bima Yojana first, with the official passage, the eligibility
+checklist, the documents to carry and the helpline — and marks it as a cross-lingual match. A Marathi streetlight
+and garbage complaint routes to Roads, Bridges & PWD, and the same complaint filed in Hindi the same
+week is flagged as a duplicate before it becomes a second ticket. Measured: keyword search (BM25) on
+the same 24 questions scores Recall@1 29.2%; on the cross-lingual cases the right document lands at
+rank 22 (Tamil), 41 (Marathi) and 54 (Kannada).
 
-A citizen who does not read English has to find the government scheme that fits their situation,
-and the scheme documents are written in a different language from the one they ask in. Today that
-means a Common Service Centre operator manually guessing keywords on myscheme.gov.in, or the citizen
-walking away.
+**3. What it does**
+Embeds 100 curated welfare records — all 22 scheduled Indian languages plus English — once with Param
+2 Embedding, then ranks them by meaning for a question asked in any of those languages or in Hinglish.
+Each result shows the matched official passage, an eligibility checklist, the documents required, the
+helpline, a confidence level and a link to the source. The same index routes citizen complaints to
+one of six municipal departments and flags cross-lingual duplicates. Param 2 Embedding is the only
+model: no LLM, no re-ranker, nothing generated.
 
-Example: a farmer in Madhubani says in Maithili-accented Hindi, "मेरी फसल बारिश और ओलावृष्टि से खराब
-हो गई है, फसल बीमा का पैसा कैसे मिलेगा?" JanSetu returns the Pradhan Mantri Fasal Bima Yojana record
-first — with the official passage, the eligibility checklist, the documents to carry and the helpline
-— even though that record is written in English and the question was asked in Hindi. A Tamil question
-about a daughter's college hostel fee retrieves the National Scholarship Portal record; a Marathi
-question about heart and knee surgery retrieves Ayushman Bharat. No translation step, no generated
-text: the product finds and shows the real document.
+**4. Who it's for**
+Citizens who speak an Indian language but face English scheme documents, and the CSC operators,
+municipal helpdesk staff, panchayat staff and NGO field workers who look things up for them.
 
-The second half is the same machinery pointed at municipal complaints: one Marathi complaint about a
-broken streetlight and uncollected garbage is routed to Roads, Bridges & PWD, and repeat complaints
-filed in Hindi or English the same week are flagged as likely duplicates before they become a fourth
-ticket for the same pothole.
+**5. Future plans / vision**
+Replace the 100 curated records with the full myscheme.gov.in corpus and index state circulars as they
+are published, so a district-specific scheme is searchable the day it is issued. State and district
+ranking so a Bihar scheme outranks a similarly worded Kerala one. Eligibility filters (age, income,
+land holding) as plain deterministic code. A CSC operator console and a ward dashboard for duplicate
+detection, then a WhatsApp front door.
 
-**What it does**
+**6. GitHub repository link**
+[FILL IN — create an empty public repo named jansetu, then `git push -u origin main`; the link must
+open without signing in]
 
-JanSetu embeds a citizen's question in any of 22 Indian languages or English and retrieves the
-government scheme, advisory or legal-aid notice that answers it — including documents written in a
-different language — showing the official passage, eligibility, documents and helpline verbatim.
-The same embedding index routes citizen complaints to the right municipal department and flags
-duplicate complaints across languages. Param 2 Embedding is the only AI model in the product; there
-is no LLM, so the product finds and shows content instead of writing it.
-
-**Who it's for**
-
-Common Service Centre (CSC) operators and municipal helpdesk staff, who are the ones actually
-filling these forms for citizens today; farmers and small shopkeepers who ask in their own language;
-students and parents looking for scholarships; and citizens filing a grievance in a language the
-receiving office does not read.
-
-**Future plans / vision**
-
-1. Replace the 100 curated records with the full myscheme.gov.in and state-portal corpus, and index
-   every state circular as it is published, so a CSC operator's local scheme is searchable the day it
-   is issued.
-2. Ship it where the work already happens: a CSC operator console, a WhatsApp-style lookup, and a
-   municipal ward dashboard for duplicate detection.
-3. Turn the grievance router into a real triage queue with SLA timers, so a routed complaint is
-   measurably faster to close.
-4. Grow the evaluation set from 24 questions to a few hundred, balanced across all 22 languages, and
-   publish the numbers per language.
-
-**GitHub repository link**
-
-https://github.com/QuantumCoder-14/jansetu
-
-**Languages tested on**
-
+**7. Languages tested on**
 Queries: Hindi, Tamil, Marathi, Bengali, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu,
-Assamese, and Hinglish (Roman-script Hindi-English). Corpus: all 22 scheduled Indian languages plus
-English (23 languages, every one represented in the 100 documents). Interface: all 23.
+Assamese, and Hinglish — 24 labelled queries in the evaluation set. Corpus and interface: all 22
+scheduled Indian languages plus English (23 languages, every one represented among the 100 records).
 
-**Live demo link** _(optional)_
-[FILL IN if you host it — make sure it opens in a private window]
+**8. Live demo link**
+[FILL IN if hosted — check it opens in a private browser window]
 
-**Presentation link** _(optional)_
-[FILL IN a Google Slides / Drive link set to "Anyone with the link"]
+**9. Presentation link**
+[blank or Google Slides set to "Anyone with the link"]
 
----
+**10. README**
+In the repo root: what it does and for whom, how to run it, every model call with its endpoint and
+input count, results, limitations, credits.
 
-## Inside the repo
+**11. Evaluation**
+`evaluation/queries.csv` (24 labelled queries with their expected document), `evaluation/EVALUATION.md`
+(method, metrics, limitations), `evaluation/keyword_baseline_results.md` (measured BM25 comparison:
+Recall@1 29.2%, Recall@3 37.5%, MRR 0.3977), `evaluation/results.md` (Param 2 numbers, written by
+`npm run eval`). Same benchmark live in the product under the Evaluation tab.
 
-**README.md** — what it does and for whom, how to run it, every model call, results, languages
-tested, credits. `README.md`
+**12. API key used**
+[PASTE THE EVENT KEY FROM THE EMAIL]
 
-**Evaluation** — `evaluation/` holds the 24 test queries (`queries.csv`), the Param 2 results
-(`results.md`, produced by `npm run eval`), and the measured keyword-search comparison
-(`keyword_baseline_results.md`): BM25 scores Recall@1 29.2% / Recall@3 37.5% on the same questions,
-and misses the cross-lingual cases outright.
+**13. Solo or team, and team name**
+[FILL IN]
 
----
+**14. Techfest Team ID and Competition ID**
+[TM-… / BGA-… if registered on techfest.org, else blank]
 
-## Your team
+**15. Full names of all members**
+[FILL IN — as they should appear on certificates]
 
-**API key used** — [PASTE THE EVENT KEY EMAILED TO YOUR TEAM]
+**16. Team lead's email and phone number**
+[FILL IN both]
 
-**Solo or team, and team name** — [Solo → your full name as the team name, or team name]
+**17. Team background**
+[Tech / Non-tech / Mixed]
 
-**Techfest Team ID and Competition ID** — [TM-… / BGA-… if you registered on techfest.org, else blank]
+**18. In person or online**
+[In person at IIT Bombay / Online]
 
-**Full names of all members** — [as they should appear on certificates]
+**19. Age**
+[FILL IN — if any member is under 18, the team takes part for mentorship only]
 
-**Team lead's email and phone number** — [email] / [phone]
+**20. Declaration**
+Yes — Param 2 Embedding is the only AI model in our product, the README lists every model call it
+makes, and the work is our own.
 
-**Team background** — [Tech / Non-tech / Mixed]
-
-**In person or online** — [In person at IIT Bombay / Online]
-
-**Age** — [If any member is under 18, the team takes part for mentorship only]
-
----
-
-## Confirm
-
-**Declaration** — Param 2 Embedding is the only AI model in our product, the README lists every model
-call the product makes, and the work is our own.
-
-**Judging** — We agree that BharatGen does all the judging, and its decisions are final.
+**21. Judging**
+Agree — BharatGen does all the judging, and its decisions are final.
