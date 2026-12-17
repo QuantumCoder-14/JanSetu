@@ -1,0 +1,25 @@
+id,query,query_language,expected_doc_id,expected_doc_title,expected_doc_language
+EV-01,"मेरी फसल बारिश और ओलावृष्टि से खराब हो गई है, फसल बीमा का पैसा कैसे मिलेगा?",Hindi,pm-fasal-bima,"Pradhan Mantri Fasal Bima Yojana (PMFBY)",English
+EV-02,"என் மகளுக்கு கல்லூரி படிப்புக்கு கல்வி உதவித்தொகை மற்றும் விடுதி செலவு உதவி தேவை",Tamil,nsp-post-matric-scholarship,"National Scholarship Portal — Post-Matric & Pragati Scholarship",English
+EV-03,"माझ्या वडिलांच्या हृदयाच्या आणि गुडघ्याच्या शस्त्रक्रियेसाठी रुग्णालयात ५ लाखापर्यंत मोफत उपचार",Marathi,ayushman-bharat-pmjay,"Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY)",English
+EV-04,"আমার ছোট দোকানের ব্যবসার জন্য কোনো জামানত ছাড়াই ব্যাঙ্ক থেকে কম সুদে লোন দরকার",Bengali,pm-mudra-yojana,"Pradhan Mantri MUDRA Yojana (Shishu, Kishor, Tarun)",Bengali
+EV-05,"రైతులకు బీజం మరియు ఎరువుల కోసం తక్కువ వడ్డీకి 4 శాతం వడ్డీపై వ్యవసాయ రుణం",Telugu,kisan-credit-card,"Kisan Credit Card (KCC) & Interest Subvention",English
+EV-06,"ઘરની છત ઉપર સોલાર પેનલ લગાવીને દર મહિને 300 યુનિટ મફત વીજળી મેળવવા માટે સબસિડી",Gujarati,pm-surya-ghar-solar,"PM Surya Ghar: Muft Bijli Yojana (Rooftop Solar)",English
+EV-07,"ಮಹಿಳೆಯರು ಮತ್ತು ಬಡ ಕಾರ್ಮಿಕರಿಗೆ ಜಮೀನು ವಿವಾದಕ್ಕೆ ಉಚಿತ ವಕೀಲರ ಕಾನೂನು ಸಹಾಯ",Kannada,nalsa-free-legal-aid,"NALSA Free Legal Aid & Tele-Law Citizen Clinic",English
+EV-08,"കുറഞ്ഞ വിലയ്ക്ക് പ്രമേഹത്തിനും രക്തസമ്മർദ്ദത്തിനും ജനറിക് മരുന്നുകൾ എവിടെ ലഭിക്കും?",Malayalam,jan-aushadhi-kendra,"Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",Hindi
+EV-09,"ਕਿਸਾਨਾਂ ਨੂੰ ਸਾਲਾਨਾ 6000 ਰੁਪਏ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ ਸਿੱਧੀ ਆਰਥਿਕ ਮਦਦ ਵਾਲੀ ਸਕੀਮ",Punjabi,pm-kisan-samman,"PM-KISAN Samman Nidhi Income Support",Hindi
+EV-10,"ମାଟି ପରୀକ୍ଷା କରି ଫସଲରେ କେତେ ସାର ପକାଇବେ ଏବଂ ପୋକ ନିୟନ୍ତ୍ରଣ ପରାମର୍ଶ",Odia,soil-health-advisory,"Soil Health Card & Kharif Pest Advisory",Tamil
+EV-11,"بڑھئی اور درزی جیسے کاریگروں کو اوزار کٹ اور 5 فیصد سود پر قرض کی سرکاری اسکیم",Urdu,pm-vishwakarma-yojana,"PM Vishwakarma Artisan & Craftsperson Support",English
+EV-12,"bina guarantee ke college education loan chahiye jisme 3 percent interest subsidy mile",Hinglish,vidyalakshmi-education-loan,"PM-Vidyalaxmi Higher Education Loan & Interest Subsidy",Marathi
+EV-13,"कच्चे मकान की जगह पक्का घर बनाने के लिए सरकारी सब्सिडी और आवास सहायता",Hindi,pm-awas-yojana,"Pradhan Mantri Awas Yojana (Gramin & Urban 2.0)",Hindi
+EV-14,"10 साल से कम उम्र की बेटी की पढ़ाई के लिए डाकघर बचत खाता और ज्यादा ब्याज",Hindi,sukanya-samriddhi-yojana,"Sukanya Samriddhi Yojana (Girl Child Savings)",English
+EV-15,"सब्जी ठेला लगाने वाले और फुटपाथ विक्रेता के लिए 10000 रुपये का बिना गारंटी लोन",Hindi,pm-svanidhi-street-vendor,"PM SVANidhi Street Vendor Micro-Credit",English
+EV-16,"60 साल की उम्र के बाद बुजुर्ग मजदूर और ड्राइवर को हर महीने 5000 पेंशन योजना",Hindi,atal-pension-yojana,"Atal Pension Yojana & Old-Age Social Security Pension",English
+EV-17,"ऑनलाइन शॉपिंग धोखाधड़ी या सरकारी दफ्तर से राशन कार्ड की जानकारी के लिए 10 रुपये की आरटीआई शिकायत",Hindi,rti-online-grievance,"Right to Information (RTI) & Consumer Protection Act Helpline",English
+EV-18,"निर्माण मजदूर और डिलीवरी वर्कर के लिए 2 लाख दुर्घटना बीमा और यूएएन कार्ड पंजीकरण",Hindi,e-shram-unorganized-worker,"e-Shram Unorganized Worker Registration & Accident Insurance",English
+EV-19,"70 साल से अधिक उम्र के सभी बुजुर्गों को बिना आय सीमा के 5 लाख मुफ्त अस्पताल इलाज कार्ड",Hindi,pm-vaya-vandana-senior-70,"Ayushman Vaya Vandana Card — ₹5 Lakh Free Cover for All 70+ Seniors",Malayalam
+EV-20,"નળ અને ટપક સિંચાઈ પાઈપ ખેતરમાં લગાવવા માટે ખેડૂતને 55 ટકા સબસિડી યોજના",Gujarati,pm-krishi-sinchayee-drip,"PM Krishi Sinchayee Yojana — Drip & Sprinkler Micro-Irrigation",Gujarati
+EV-21,"গাওঁৰ ঘৰত বিনামূলীয়া বিজুলী সংযোগ আৰু এলইডি বাল্বৰ বাবে কোনখন চৰকাৰী আঁচনি আছে?",Assamese,saubhagya-household-electricity,"Saubhagya & Rural Household Electricity Connection Scheme",Assamese
+EV-22,"खादी आणि कुंभार कामासाठी मोफत इलेक्ट्रिक चाक आणि कारागीर टूलकिट योजना",Marathi,khadi-gramodyog-artisan-loan,"KVIC Gramodyog Vikas Yojana — Pottery, Honey & Artisan Toolkit Grant",Marathi
+EV-23,"आदिवासी बच्चों के लिए कक्षा 6 से 12 तक मुफ्त हॉस्टल, खाना और सीबीएसई पढ़ाई वाला एकलव्य स्कूल",Hindi,pm-shri-eklavya-residential,"Eklavya Model Residential Schools (EMRS) Free Tribal Boarding",Santali
+EV-24,"गांव के सीएससी केंद्र से वकील के साथ वीडियो कॉल पर मुफ्त कानूनी सलाह लेने की योजना",Hindi,tele-law-nyaya-bandhu,"Tele-Law & Nyaya Bandhu — Free Video Consultation with Lawyers at CSC",Hindi

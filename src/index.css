@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Bengali', 'Noto Sans Telugu', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Bengali', 'Noto Sans Telugu', 'Noto Sans Gujarati', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Gurmukhi', 'Noto Sans Oriya', 'Noto Sans Arabic', 'Noto Sans Meetei Mayek', 'Noto Sans Ol Chiki', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer utilities {
+  /* True superellipse squircles where supported, with smooth squircle-like radii fallback */
+  .squircle-card {
+    border-radius: 26px;
+    box-shadow: 0 10px 26px -12px rgba(45, 32, 14, 0.16), 0 2px 6px rgba(45, 32, 14, 0.06);
+  }
+  :is(.dark .squircle-card) {
+    box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+  }
+
+  .squircle-panel {
+    border-radius: 20px;
+  }
+
+  .squircle-sm {
+    border-radius: 14px;
+  }
+
+  @supports (corner-shape: squircle) {
+    .squircle-card,
+    .squircle-panel,
+    .squircle-sm,
+    .duo-btn {
+      corner-shape: squircle;
+    }
+  }
+
+  /* Tactile Duolingo-style 3D push buttons (compositor-only translateY on active press) */
+  .duo-btn {
+    border-radius: 16px;
+    transition-property: transform, box-shadow, background-color, border-color;
+    transition-duration: 120ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .duo-btn-primary {
+    background-color: #1B365D;
+    color: #FFFFFF;
+    border: 1px solid #132847;
+    box-shadow: 0 4px 0 #0E1F38;
+  }
+  .duo-btn-primary:hover:not(:disabled) {
+    background-color: #214270;
+  }
+  .duo-btn-primary:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #0E1F38;
+  }
+  :is(.dark .duo-btn-primary) {
+    background-color: #F59E0B;
+    color: #0F172A;
+    border: 1px solid #D97706;
+    box-shadow: 0 4px 0 #92400E;
+  }
+  :is(.dark .duo-btn-primary:hover:not(:disabled)) {
+    background-color: #FBBF24;
+  }
+  :is(.dark .duo-btn-primary:active:not(:disabled)) {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #92400E;
+  }
+
+  .duo-btn-saffron {
+    background-color: #EA580C;
+    color: #FFFFFF;
+    border: 1px solid #C2410C;
+    box-shadow: 0 4px 0 #9A3412;
+  }
+  .duo-btn-saffron:hover:not(:disabled) {
+    background-color: #F97316;
+  }
+  .duo-btn-saffron:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #9A3412;
+  }
+
+  .duo-btn-secondary {
+    background-color: #FFFFFF;
+    color: #292524;
+    border: 1.5px solid #D8D0C2;
+    box-shadow: 0 3px 0 #D8D0C2;
+  }
+  .duo-btn-secondary:hover:not(:disabled) {
+    background-color: #FAF6EE;
+    border-color: #B9AE9A;
+  }
+  .duo-btn-secondary:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #D8D0C2;
+  }
+  :is(.dark .duo-btn-secondary) {
+    background-color: #0F172A;
+    color: #E2E8F0;
+    border: 1.5px solid #334155;
+    box-shadow: 0 3px 0 #020617;
+  }
+  :is(.dark .duo-btn-secondary:hover:not(:disabled)) {
+    background-color: #1E293B;
+    border-color: #475569;
+  }
+  :is(.dark .duo-btn-secondary:active:not(:disabled)) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #020617;
+  }
+
+  .duo-btn-active {
+    background-color: #EFF4FB;
+    color: #1B365D;
+    border: 1.5px solid #1B365D;
+    box-shadow: 0 3px 0 #1B365D;
+  }
+  .duo-btn-active:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #1B365D;
+  }
+  :is(.dark .duo-btn-active) {
+    background-color: #1E293B;
+    color: #FCD34D;
+    border: 1.5px solid #F59E0B;
+    box-shadow: 0 3px 0 #B45309;
+  }
+  :is(.dark .duo-btn-active:active:not(:disabled)) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #B45309;
+  }
+}

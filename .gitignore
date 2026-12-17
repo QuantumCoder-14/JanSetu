@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Optional: the 13 MB live-vector cache regenerates on first search
+# .cache/

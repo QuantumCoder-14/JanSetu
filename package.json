@@ -1,0 +1,38 @@
+{
+  "name": "jansetu",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "JanSetu \u2014 multilingual citizen aid, scheme finder and grievance router built on Param 2 Embedding (BharatGen Embeddathon 2026).",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx server.ts",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit",
+    "eval": "tsx scripts/evaluate.ts",
+    "eval:keyword": "tsx evaluation/keywordBaseline.ts",
+    "eval:queries": "tsx scripts/export-queries.ts"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
