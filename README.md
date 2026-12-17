@@ -241,9 +241,8 @@ india.gov.in, and individual ministry pages); every record links to its official
 
 | Item | |
 | --- | --- |
-| Team ID | _(fill in from your Techfest registration)_ |
+| Team ID |TM-7C5918D512E |
 | Code | this repository |
 | README | this file |
 | Evaluation | [`evaluation/EVALUATION.md`](evaluation/EVALUATION.md) · [`evaluation/results.md`](evaluation/results.md) · [`evaluation/keyword_baseline_results.md`](evaluation/keyword_baseline_results.md) |
-| Live demo | _(fill in the deployed URL, if hosted)_ |
 | Model calls | every one is listed under [Every model call the product makes](#every-model-call-the-product-makes) and logged live at `/api/model-calls` |
