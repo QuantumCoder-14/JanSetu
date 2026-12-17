@@ -37,8 +37,7 @@ land holding) as plain deterministic code. A CSC operator console and a ward das
 detection, then a WhatsApp front door.
 
 **6. GitHub repository link**
-[FILL IN — create an empty public repo named jansetu, then `git push -u origin main`; the link must
-open without signing in]
+https://github.com/QuantumCoder-14/JanSetu
 
 **7. Languages tested on**
 Queries: Hindi, Tamil, Marathi, Bengali, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu,
