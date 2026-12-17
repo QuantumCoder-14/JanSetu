@@ -66,9 +66,10 @@ until the languages differ, and then it stops.
 
 ## What we varied
 
-1. **Retrieval strategy** — *multi-view* (document embedded as an anchor view and a detail view,
-   query scored as the max of the two) versus the *single-vector* baseline (one concatenated view).
-   Both use the same model and the same corpus, so the difference is attributable to the strategy.
+1. **Retrieval strategy** — *multi-view* (each document embedded as three views — anchor, detail and
+   intent — and scored as `0.45 × max(anchor, detail, intent) + 0.30 × intent + 0.25 × anchor`) versus
+   the *single-vector* baseline (one concatenated view). Both use the same model and the same corpus,
+   so the difference is attributable to the strategy.
 2. **Dimensions** — 2048, 1024, 512 and 256, by truncating the same embedding and re-normalising.
    This shows what a deployment on a small municipal server could actually afford.
 

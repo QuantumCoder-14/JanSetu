@@ -85,11 +85,15 @@ truncation, sorting, and a rule table of string rewrites.
 
 ### Retrieval, in one paragraph
 
-Documents are embedded in two views — an **anchor** view (title, category, one-line benefit) and a
-**detail** view (the official passage, eligibility, documents, plus Indic keyword anchors). A query
-scores a document as the **max** of its similarity to the two views (multi-view MaxSim), or against a
-single concatenated view in the single-vector baseline, so the two strategies are compared on the
-same corpus with the same model. Vectors are Matryoshka-style: the same 2048-dimension embedding is
+Documents are embedded in three views — an **anchor** view (title, regional title, category, one-line
+benefit), a **detail** view (the official passage, eligibility, documents, plus Indic keyword anchors)
+and an **intent** view (the everyday problem a citizen would describe that leads to this scheme). A
+query scores a document as
+
+$$0.45 \cdot \max(s_{anchor}, s_{detail}, s_{intent}) + 0.30 \cdot s_{intent} + 0.25 \cdot s_{anchor}$$
+
+against a single concatenated view in the single-vector baseline, so the two strategies are compared
+on the same corpus with the same model. Vectors are Matryoshka-style: the same 2048-dimension embedding is
 truncated to 1024 / 512 / 256 and re-normalised, so storage can be traded for accuracy at query
 time.
 
